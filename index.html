@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Espalier</title>
+<meta name="description" content="A vocabulary tree that grows when you remember words and blossoms when you use them.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-8 -8 16 16'%3E%3Cg fill='%23d23c62'%3E%3Cellipse cy='-4' rx='2.7' ry='3.8'/%3E%3Cellipse cy='-4' rx='2.7' ry='3.8' transform='rotate(72)'/%3E%3Cellipse cy='-4' rx='2.7' ry='3.8' transform='rotate(144)'/%3E%3Cellipse cy='-4' rx='2.7' ry='3.8' transform='rotate(216)'/%3E%3Cellipse cy='-4' rx='2.7' ry='3.8' transform='rotate(288)'/%3E%3C/g%3E%3Ccircle r='1.8' fill='%23f3d36b'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main class="wall" aria-label="Your word tree">
+  <div class="wall-bar">
+    <h1>Espalier</h1>
+    <p id="tally"></p>
+    <button id="fit" class="quiet" type="button" aria-pressed="false" hidden>See whole tree</button>
+  </div>
+  <div class="scroller" id="scroller"><svg id="tree" role="group" aria-label="Words on the tree"></svg></div>
+</main>
+<aside class="side">
+  <form id="add" autocomplete="off">
+    <label for="word">Met a new word?</label>
+    <div class="row">
+      <input id="word" name="word" list="known" maxlength="60" autocapitalize="none" spellcheck="false" placeholder="Type it here">
+      <button type="submit">Look up</button>
+    </div>
+    <datalist id="known"></datalist>
+  </form>
+  <section id="panel" aria-live="polite"></section>
+</aside>
+<dialog id="practice" aria-label="Practice"></dialog>
+<div id="toast" role="status"></div>
+<script src="js/growth.js"></script>
+<script src="js/boughs.js"></script>
+<script src="js/dictionary.js"></script>
+<script src="js/practice.js"></script>
+<script src="js/tree.js"></script>
+<script src="js/store.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
