@@ -1,0 +1,8 @@
+{
+  "name": "espalier",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "description": "A vocabulary tree that grows when you remember words and blossoms when you use them",
+  "scripts": { "test": "node --test" }
+}
